@@ -1,4 +1,4 @@
-# Banking Anomaly & Fraud Detection
+# Banking Fraud Detection
 
 This project uses K-Means clustering to segment bank customers based on their transaction patterns. The goal is to detect anomalies and identify potential fraudulent activities without needing pre-labeled data.
 
